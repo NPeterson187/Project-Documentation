@@ -22,7 +22,7 @@ Junos Version:
 
 
 
-## Progress logs (dated entries)
+## Process logs (dated entries)
 
 2026/10/27
 
