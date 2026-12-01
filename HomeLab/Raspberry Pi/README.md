@@ -10,15 +10,10 @@ I want to use this for a general lower demanding but essential sevices
 ### Processor
 
 - Chip	Broadcom BCM2712
-
 - CPU architecture	ARM Cortex-A76 (64-bit)
-
 - Cores / threads	4 / 4
-
 - Clock speed	2.4 GHz
-
 - L2 cache	512 KB per core
-
 - L3 cache	2 MB shared
 
 ### Graphics
@@ -28,22 +23,28 @@ I want to use this for a general lower demanding but essential sevices
 - OpenGL	OpenGL ES 3.1
 - Vulkan	Vulkan 1.3
 - Display outputs	2× micro HDMI (4Kp60 HDR)
-- Memory and storage
+
+### Memory and storage
+
 - RAM	8GB LPDDR4X-4267
 - Memory bus	32-bit
-RAM upgradable	No (soldered)
-Storage	microSD slot + PCIe 2.0 (via NVMe HAT)
-Connectivity
-Wi-Fi	Wi-Fi 5 (802.11ac dual-band)
-Bluetooth	Bluetooth 5.0 / BLE
-Ethernet	Gigabit (PoE+ support via HAT)
-USB-A	2× USB 3.0, 2× USB 2.0
-GPIO	40-pin standard header
-PCIe	1× PCIe 2.0 x1
-Physical and power
-Dimensions	85 × 56 × 17 mm
-Weight	~46 g
-Power input	USB-C 5V 5A (27W) recommended
+- RAM upgradable	No (soldered)
+- Storage	microSD slot + PCIe 2.0 (via NVMe HAT)
+
+### Connectivity
+
+- Wi-Fi	Wi-Fi 5 (802.11ac dual-band)
+- Bluetooth	Bluetooth 5.0 / BLE
+- Ethernet	Gigabit (PoE+ support via HAT)
+- USB-A	2× USB 3.0, 2× USB 2.0
+- GPIO	40-pin standard header
+- PCIe	1× PCIe 2.0 x1
+
+### Physical and power
+
+- Dimensions	85 × 56 × 17 mm
+- Weight	~46 g
+- Power input	USB-C 5V 5A (27W) recommended
 
 ## Setup Steps
 
@@ -51,6 +52,7 @@ Power input	USB-C 5V 5A (27W) recommended
 
 ## Config (commands, files)
 
+<img width="369" height="103" alt="ufw status" src="https://github.com/user-attachments/assets/4fb1b6b4-9f26-4d4b-ac2e-06862ce82e21" />
 
 
 ## Troubleshooting
@@ -59,6 +61,6 @@ Power input	USB-C 5V 5A (27W) recommended
 
 ## Proccess Log (dated entries)
 
-
+2026/11/30 - I am setting up Pi hole, I accidentily tried logging in through wsl. But now I am having an error with atp update where its trying to fetch a debian file. 
 
 ## Resources / Links
