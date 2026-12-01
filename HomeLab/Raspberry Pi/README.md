@@ -100,14 +100,15 @@ Pi-hole:
 - Other things that can cause this: a second DNS server on the device, IPv6 DNS from the router, and DNS over HTTPS in the browser.
 - Diagnosis tip: check the Query Log in the Pi-hole admin page to see whether the device's queries arrive at all.
 
-**SSH login problems**
-- Symptom: [what you saw]
-- Cause: [what it was]
-- Fix: [what you did]
-
-
 ## Proccess Log (dated entries)
 
 2026/11/30 - I am setting up Pi hole, I accidentily tried logging in through wsl. But now I am having an error with atp update where its trying to fetch a debian file. 
+- Updated and cleaned up the system.
+- Hit the Debian mirror error during `apt update` and fixed it by clearing the cache.
+- Installed Pi-hole and verified blocking on one test device.
+- Next: switch the router's DNS to the Pi, with a secondary DNS server as a fallback.
 
 ## Resources / Links
+
+- Pi-hole docs: https://docs.pi-hole.net
+- Raspberry Pi OS docs: https://www.raspberrypi.com/documentation/
