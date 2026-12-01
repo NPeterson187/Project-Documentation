@@ -1,5 +1,6 @@
 # Integration of my Raspberry Pi
 
+Status: In progress
 
 ## Overview (what and why)
 
@@ -48,6 +49,14 @@ I want to use this for a general lower demanding but essential sevices
 
 ## Setup Steps
 
+1. Logged in over SSH with key-only authentication.
+2. Set a Static Ip for the pi
+3. Ran `sudo apt update`. It failed at first (see Troubleshooting) and worked after clearing the package cache.
+4. Ran `sudo apt full-upgrade` and `sudo apt autoremove` to bring the system up to date and remove unused packages.
+5. Opened firewall ports for Pi-hole, limited to the LAN only.
+6. Installed Pi-hole with the official installer.
+7. Chose Quad9 as upstream DNS and kept the default blocklist.
+8. Tested on one device by setting its DNS to the Pi's IP before changing anything network-wide.
 
 
 ## Config (commands, files)
