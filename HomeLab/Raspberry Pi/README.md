@@ -61,11 +61,49 @@ I want to use this for a general lower demanding but essential sevices
 
 ## Config (commands, files)
 
-<img width="369" height="103" alt="ufw status" src="https://github.com/user-attachments/assets/4fb1b6b4-9f26-4d4b-ac2e-06862ce82e21" />
+Firewall rules (ufw), with the subnet replaced by a placeholder:
 
+```
+sudo ufw allow from 192.168.X.0/24 to any port 53
+sudo ufw allow from 192.168.X.0/24 to any port 80 proto tcp
+sudo ufw allow from 192.168.X.0/24 to any port 443 proto tcp
+```
+
+- Port 53: DNS (TCP and UDP)
+- Ports 80/443: Pi-hole admin web interface
+- Port 22: SSH [LAN-only or open]
+- SSH: key-only login, password login disabled, root login disabled
+
+Pi-hole:
+
+- Upstream DNS: Quad9
+- Blocklists: default
+- Query logging: default
 
 ## Troubleshooting
 
+**`apt update` fails with "Conflicting distribution" and "File has unexpected size"**
+- Cause: Debian's mirror was mid-sync and served mismatched files.
+- Fix: Clear the cached package lists, then retry.
+  ```
+  sudo rm -rf /var/lib/apt/lists/*
+  sudo apt update
+  ```
+
+**Pi-hole installer fails at "Update local cache of available packages"**
+- Cause: the same `apt update` failure above.
+- Fix: get `sudo apt update` working first, then rerun the installer.
+
+**Pi-hole installed but ads not blocked on the test device**
+- Cause: DNS was set on the individual Wi-Fi network instead of the adapter properties, so queries kept going to the old DNS server.
+- Fix: set the DNS server in the Wi-Fi adapter's IPv4 properties.
+- Other things that can cause this: a second DNS server on the device, IPv6 DNS from the router, and DNS over HTTPS in the browser.
+- Diagnosis tip: check the Query Log in the Pi-hole admin page to see whether the device's queries arrive at all.
+
+**SSH login problems**
+- Symptom: [what you saw]
+- Cause: [what it was]
+- Fix: [what you did]
 
 
 ## Proccess Log (dated entries)
