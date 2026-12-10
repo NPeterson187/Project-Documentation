@@ -15,7 +15,7 @@ Graphix: Nvidia 4070 super
 
 RAM: 32 GB DDR5
 
-Sotrage: Samsung 980 Pro 2Tb
+Sotrage: Samsung 980 Pro 2Tb SSD
 
 
 ## Setup Steps
