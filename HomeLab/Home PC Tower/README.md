@@ -9,11 +9,13 @@ I have my old-ish PC I used for gaming. I want to integrate it into my homelab t
 
 OS: Windows 11
 
-CPU:
+CPU: AMD Ryzen 7700
 
 Graphix: Nvidia 4070 super
 
 RAM: 32 GB DDR5
+
+Sotrage: Samsung 980 Pro 2Tb
 
 
 ## Setup Steps
