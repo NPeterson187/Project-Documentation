@@ -2,7 +2,7 @@ This section will include all projects relating to my homelab and progress to my
 
 # Current projects
 
-- Setting up Juniper Switch
+- 
 
 
 # finished projects
