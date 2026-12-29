@@ -108,6 +108,8 @@ Pi-hole:
 - Installed Pi-hole and verified blocking on one test device.
 - Next: switch the router's DNS to the Pi, with a secondary DNS server as a fallback.
 
+2026/12/29 - Nothing much has changed I have restarted to system a few times so I know that it works even after a power failier, but it is still running Pi-hole and nothing else. I think I want to put a managing software on this device.
+
 ## Resources / Links
 
 - Pi-hole docs: https://docs.pi-hole.net
