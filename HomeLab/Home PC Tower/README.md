@@ -106,6 +106,10 @@ Fix: plug the tower into the main router with an Ethernet cable.
 
 2026/12/10 - I have done a lot with the tower. I turned it into a proxmox server that I can power on whenever and I have already made a test linux VM. Now I need to add a VPN so I can accese it anywhere securly.
 
+2026/12/29 - I added a ubuntu container to the proxmox server and set up an ai that analyzes curling (the sport) games. My dad wanted me to figure out its capabilites with his clubs systems, so I used my setup to assist.
+
+2026/12/29 - I added a new 1 Terabyte hard drive. I dont know what I might do with the system at this poit but I think I want to add some sort of monitoring software so I can view the pi and this computer.
+
 ## Resources / Links
 
 Resources / Links
