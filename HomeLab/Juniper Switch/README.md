@@ -44,6 +44,8 @@ I no longer need the adapter. I will just buy a ethernet to USB, serial adapter
 
 I researched some more and found out the method I was going to use doesn't work, so I will just get the adapter
 
+2026/12/29 - I have made no progress mainly because I have no use for this device yet. My Tower running proxmox is in a different location than my pi and honestly I dont need this switch until I have more devices. But right now I can accese the switch with a RJ-45 connector to USB connector.
+
 ## Resources / Links
 
 
