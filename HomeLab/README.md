@@ -2,7 +2,8 @@ This section will include all projects relating to my homelab and progress to my
 
 # Current projects
 
-- 
+- Device and application managing software installation
+- IDS software
 
 
 # finished projects
